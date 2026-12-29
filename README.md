@@ -53,7 +53,7 @@ Example: A shop owner needs a banner. They filter by "Poster & Banner", see one 
 ৳300, and send a request with their budget and deadline. They then continue the conversation 
 on WhatsApp and find the order in their history marked "Pending". 
 
-7. Why Krevo Visuals 
+6. Why Krevo Visuals 
 For clients
   -Prices are visible from the start. 
   -Ordering takes one short form. 
