@@ -16,7 +16,6 @@ order request and follow its status, all in one place.
 - Help new visitors quickly, without waiting for a reply.
 
 3. Sevices
-----------------------------------------------------------------------
 |   Service              |         What the client gets              |
 | ---------------------- | ----------------------------------------- |
 | AI Videos              | Videos created with AI technology         |
