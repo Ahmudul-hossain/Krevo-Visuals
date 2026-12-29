@@ -22,7 +22,6 @@ order request and follow its status, all in one place.
 | Graphic Design         | Logos, brand packs and social media posts |
 | Poster & Banner Design | Event posters and shop banners            |
 | Creative Solutions     | Custom work based on the client's idea    |
-----------------------------------------------------------------------
 
 ## 4. What the Website Does  
 - Design gallery: Designs appear as cards with a category and a price in BDT. - - - 
@@ -69,7 +68,6 @@ For the studio
 | Frontend  | HTML, CSS, JavaScript |
 | Backend   | PHP, Laravel          |
 | Database  | PostgreSQL            |   
--------------------------------------
    
  
 
