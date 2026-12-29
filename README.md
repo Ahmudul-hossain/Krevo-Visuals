@@ -1,21 +1,19 @@
+# CSE 3100_Krevo-Visuals
 # Krevo-Visuals
-Krevo-Visuals, Beyond Ideas. Beyond Limits.
-Krevo Visuals 
-Beyond Ideas. Beyond Limits. 
-
-1. About the Project 
+### Krevo-Visuals, Beyond Ideas Beyond Limits.
+## 1. About the Project 
 Krevo Visuals is a website for a creative studio that makes AI videos, edited videos, graphic 
 designs, posters and banners. Clients can browse designs, see the price of each one, send an 
 order request and follow its status, all in one place.
 
-2. Objectives 
+## 2. Objectives 
 - Give the studio one place to present its work and services. 
 - Show the price on every design, so clients know the cost before they ask. 
 - Replace scattered order messages with one clear request form. 
 - Let clients check their past and current orders themselves. 
 - Help new visitors quickly, without waiting for a reply.
 
-3. Sevices
+## 3. Sevices
 ----------------------------------------------------------------------
 |   Service              |         What the client gets              |
 | ---------------------- | ----------------------------------------- |
@@ -26,7 +24,7 @@ order request and follow its status, all in one place.
 | Creative Solutions     | Custom work based on the client's idea    |
 ----------------------------------------------------------------------
 
-4. What the Website Does  
+## 4. What the Website Does  
 - Design gallery: Designs appear as cards with a category and a price in BDT. - - - 
 - Category filter: One click shows only AI videos, video editing, graphic design, or 
   posters and banners. 
@@ -41,7 +39,7 @@ order request and follow its status, all in one place.
   prices. 
 - Screen: The layout fits phones and computers.
 
-5. How an Order Works
+## 5. How an Order Works
 - Browse the designs and choose a category. 
 - Check the price on the design card. 
 - Fill in the order form with the service, budget, deadline and description. 
@@ -53,7 +51,7 @@ Example: A shop owner needs a banner. They filter by "Poster & Banner", see one 
 ৳300, and send a request with their budget and deadline. They then continue the conversation 
 on WhatsApp and find the order in their history marked "Pending". 
 
-6. Why Krevo Visuals 
+## 6. Why Krevo Visuals 
 For clients
   - Prices are visible from the start. 
   - Ordering takes one short form. 
@@ -64,7 +62,7 @@ For the studio
   - Common questions are answered by the helper. 
   - Work, prices, reviews and policies stay together on one site.
 
-7. Tools and Platforms
+## 7. Tools and Platforms
 -------------------------------------
 | Component | Technology            |
 | --------- | --------------------- |
