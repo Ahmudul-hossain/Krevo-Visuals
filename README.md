@@ -14,7 +14,7 @@ order request and follow its status, all in one place.
 - Help new visitors quickly, without waiting for a reply.
 
 ## 3. Sevices
-----------------------------------------------------------------------
+
 |   Service              |         What the client gets              |
 | ---------------------- | ----------------------------------------- |
 | AI Videos              | Videos created with AI technology         |
@@ -63,7 +63,7 @@ For the studio
   - Work, prices, reviews and policies stay together on one site.
 
 ## 7. Tools and Platforms
--------------------------------------
+
 | Component | Technology            |
 | --------- | --------------------- |
 | Frontend  | HTML, CSS, JavaScript |
